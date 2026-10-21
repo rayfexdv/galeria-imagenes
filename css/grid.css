@@ -1,0 +1,65 @@
+.grilla{
+    width: 100%;
+    aspect-ratio: 3/1;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    grid-template-rows: 1fr 1.5fr 1.2fr;
+    grid-template-areas: 
+    ". dos"
+    "uno tres"
+    "cuatro cuatro"
+    ;
+}
+#item1{
+    grid-area: uno;
+    background-color: aquamarine;
+}
+#item2{
+    grid-area: dos;
+    background-color: black;
+}
+#item3{
+    grid-area: tres;
+    background-color: yellowgreen;
+}
+#item4{
+    grid-area: cuatro;
+    background-color: tomato;
+}
+#item5{
+    grid-area: cinco;
+    background-color: rgb(71, 255, 184);
+}
+#item6{
+    grid-area: seis;
+    background-color: rgb(102, 71, 255);
+}
+#item7{
+    grid-area: siete;
+    background-color: rgb(255, 221, 71);
+}
+#item8{
+    grid-area: ocho;
+    background-color: rgb(255, 71, 249);
+} 
+#item9{
+    grid-area: nueve;
+    background-color: tomato;
+}
+
+
+
+.grilla-pal{
+    width: 40%;
+    aspect-ratio: 1;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1.25fr 1.25fr 1fr;
+    grid-template-areas:
+    "uno dos dos tres"
+    "uno dos dos cuatro"
+    "cinco seis siete ocho"
+    "nueve seis siete ocho"
+    ;
+}

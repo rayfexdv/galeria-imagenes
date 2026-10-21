@@ -1,3 +1,16 @@
 .vid16-9{
     aspect-ratio: 16/9;
 }
+
+
+.mapas-columnas{
+    display: flex;
+    article{
+        width: 50%;
+        iframe{
+            padding: 20px;
+            width: 100%;
+            min-height: 350px;
+        }
+    }
+}
